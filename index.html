@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Applet</title>
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme');
+            if (theme === 'dark') {
+                document.documentElement.classList.add('dark');
+            }
+        })();
+    </script>
+</head>
+</head>
+
+<body>
+    <input type="checkbox" id="theme-toggle" hidden>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo-href">
+                    <img src="img/logo.svg" alt="Applet company logo" class="logo-img">
+                    <span class="logo-text">Applet</span>
+                </a>
+                <div class="nav-group">
+                    <div class="nav-links-wrapper">
+                        <ul class="nav-links">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                            <li><a href="#faq">FAQ</a></li>
+                            <li><a href="#contacts">Contacts</a></li>
+                        </ul>
+                        <label for="theme-toggle" class="theme-toggle-btn desktop-theme-toggle" aria-label="Switch theme">
+                            <img src="img/sun_icon.svg" alt="Light theme" class="icon-sun">
+                            <img src="img/moon_icon.svg" alt="Dark theme" class="icon-moon">
+                        </label>
+                        <div class="mobile-menu-footer">
+                            <div class="societies">
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/twitter.svg" alt="Twitter icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/linkedin.svg" alt="LinkedIn icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/facebook.svg" alt="Facebook icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/github.svg" alt="GitHub icon" class="social-icon">
+                                </a>
+                            </div>
+                            <label for="theme-toggle" class="theme-toggle-btn" aria-label="Switch theme">
+                                <img src="img/sun_icon2.svg" alt="Light theme" class="icon-sun2">
+                                <img src="img/moon_icon2.svg" alt="Dark theme" class="icon-moon2">
+                            </label>
+                        </div>
+                    </div>
+                    <div class="burger-menu-toggle">
+                        <div class="burger-icon">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="start-window" class="start-window">
+            <div class="container">
+                <div class="start-content">
+                    <h1>
+                        Custom Digital Solutions
+                        <br>
+                        for Ambitious Brands
+                    </h1>
+                    <h2 class="fw">
+                        Tailoring approaches to unique needs, transforming ideas
+                        <br>
+                        into exceptional digital experiences.
+                    </h2>
+                    <div class="buttons">
+                        <a href="#contacts" class="contact-us">Contact Us</a>
+                        <a href="projects.html" class="projects">Projects</a>
+                    </div>
+                </div>
+                <img src="img/start-window.png" alt="Illustration of digital solutions">
+            </div>
+        </section>
+        <section id="about" class="about">
+            <div class="container">
+                <header class="about-header">
+                    <p class="tema">Who we are</p>
+                    <h2>Our Guiding Principles</h2>
+                    <p class="fw">
+                        We focus on what truly matters. Whether shaping workflows, making key
+                        <br>
+                        decisions, or growing our team, these principles define everything we do.
+                    </p>
+                </header>
+                <div class="expertise-cards">
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/smile1.svg" alt="Smiling face icon">
+                        </div>
+                        <h3>Empower Our Team</h3>
+                        <p>
+                            Recognize what drives our people. Provide the
+                            <br>
+                            tools and support they need to thrive.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/heart.svg" alt="Heart icon">
+                        </div>
+                        <h3>Support and Elevate Each Other</h3>
+                        <p>
+                            Collaboration over competition. Growth comes
+                            <br>
+                            from honesty, respect, and shared success.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/stars.svg" alt="Stars icon">
+                        </div>
+                        <h3>Take Pride in Excellence</h3>
+                        <p>
+                            Commit to quality in every project. Deliver nothing
+                            <br>
+                            but the best—every time.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/smile2.svg" alt="Smiling face icon">
+                        </div>
+                        <h3>Put Customers First</h3>
+                        <p>
+                            Listen, understand, and exceed expectations.
+                            <br>
+                            Their success is our success.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/flag.svg" alt="Flag icon">
+                        </div>
+                        <h3>Challenge the Impossible</h3>
+                        <p>
+                            Embrace complexity. Seek innovation. Boldly ask
+                            <br>
+                            "What if?" and turn it into "Why not?"
+                        </p>
+                    </div>
+                    <div class="card">
+                        <div class="icon-block">
+                            <img src="img/target.svg" alt="Target icon">
+                        </div>
+                        <h3>Master the Details</h3>
+                        <p>
+                            Excellence is in the little things. Every detail
+                            <br>
+                            counts in building something remarkable.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="reviews" class="reviews">
+            <div class="container">
+                <div class="review-slider-wrapper">
+                    <div class="review-slides">
+        
+                        <article class="review-slide">
+                            <div class="review-text">
+                                <div class="stars">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                </div>
+                                <h2>
+                                    Incredible attention to detail and professionalism. Our website turned out better than we imagined!
+                                </h2>
+                                <div class="support-text">
+                                    <h3>— Hana Saito</h3>
+                                    <p>Marketing Director, BrightWave</p>
+                                </div>
+                                <div class="menu-list">
+                                    <span class="menu-dots active" data-slide-to="0"></span>
+                                    <span class="menu-dots" data-slide-to="1"></span>
+                                    <span class="menu-dots" data-slide-to="2"></span>
+                                </div>
+                            </div>
+                            <img src="img/review-1.png" alt="Portrait of Hana Saito" class="review-img">
+                        </article>
+        
+                        <article class="review-slide">
+                            <div class="review-text">
+                                <div class="stars">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/empty-star.svg" alt="star">
+                                </div>
+                                <h2>
+                                    Reliable, efficient, and creative. The best experience we've had with a development team.
+                                </h2>
+                                <div class="support-text">
+                                    <h3>— Daniel Foster</h3>
+                                    <p>Founder, ElevateApps</p>
+                                </div>
+                                <div class="menu-list">
+                                    <span class="menu-dots active" data-slide-to="0"></span>
+                                    <span class="menu-dots" data-slide-to="1"></span>
+                                    <span class="menu-dots" data-slide-to="2"></span>
+                                </div>
+                            </div>
+                            <img src="img/review-2.png" alt="Reviewer portrait" class="review-img">
+                        </article>
+        
+                        <article class="review-slide">
+                            <div class="review-text">
+                                <div class="stars">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                    <img src="img/star.svg" alt="star">
+                                </div>
+                                <h2>
+                                    Seamless process and outstanding results! The team exceeded expectations at every step.
+                                </h2>
+                                <div class="support-text">
+                                    <h3>— Aoife Gallagher</h3>
+                                    <p>CTO, NexaTech</p>
+                                </div>
+                                <div class="menu-list">
+                                    <span class="menu-dots active" data-slide-to="0"></span>
+                                    <span class="menu-dots" data-slide-to="1"></span>
+                                    <span class="menu-dots" data-slide-to="2"></span>
+                                </div>
+                            </div>
+                            <img src="img/review-3.png" alt="Reviewer portrait" class="review-img">
+                        </article>
+        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container review-line">
+            <hr>
+        </div>
+        <section id="projects" class="projects">
+            <div class="container">
+                <header>
+                    <p class="tema">Latest projects</p>
+                    <h2>Innovations we're proud of</h2>
+                    <p>Explore our portfolio of innovative, tailored solutions delivering exceptional results for our
+                        clients.</p>
+                </header>
+                <div class="news-list">
+                </div>
+                <a href="projects.html" class="all-projects">View all projects</a>
+            </div>
+        </section>
+        <section id="faq" class="faq">
+            <div class="container">
+                <header>
+                    <h2 class="mt-0">Frequently asked questions</h2>
+                    <p>Answers to the most common questions about our services and processes.</p>
+                </header>
+                <div class="questions-list">
+                    <article class="question-item open">
+                        <h3>Do you develop both websites and mobile apps?</h3>
+                        <p>Yes, we specialize in developing both websites and mobile applications. Our team ensures that each project is tailored to meet your business goals, whether it's a website, a web application, or a mobile app for iOS and Android.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                    <article class="question-item line">
+                        <h3>How long does it take to develop a project?</h3>
+                        <p>The timeline for a project varies depending on its complexity and scope. A simple website might take a few weeks, while a large-scale application could take several months. We provide a detailed project plan and timeline after our initial consultation.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                    <article class="question-item line">
+                        <h3>What technologies do you use?</h3>
+                        <p>We use a modern tech stack tailored to your project's needs, including technologies like React, Next.js, and Node.js for web applications, and React Native or Flutter for mobile apps. We prioritize scalable, robust, and maintainable solutions.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                    <article class="question-item line">
+                        <h3>Can you redesign an existing website or app?</h3>
+                        <p>Absolutely. We offer redesign services to improve the user experience, update the visual design, and enhance the performance of existing websites and applications. Our process focuses on retaining your brand's strengths while modernizing its digital presence.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                    <article class="question-item line">
+                        <h3>Do you provide post-launch support?</h3>
+                        <p>Yes, we offer various post-launch support and maintenance packages to ensure your project remains secure, up-to-date, and performs optimally. We're here to be your long-term technology partner.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                    <article class="question-item line">
+                        <h3>How do I get a quote for my project?</h3>
+                        <p>To get a quote, simply use the "Contact Us" form below to send us a brief description of your project. We'll get back to you promptly to schedule a free consultation and discuss your ideas in more detail.</p>
+                        <button>
+                            <img src="img/plus.svg" alt="Expand" class="plus-circle">
+                            <img src="img/minus.svg" alt="Collapse" class="minus-circle">
+                        </button>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <header>
+                    <p class="tema">Contact us</p>
+                    <h2>Let's build something great together</h2>
+                    <p>Have a project in mind? Reach out, and let's bring your ideas to life.</p>
+                </header>
+                <div class="contacts-list">
+                    <a class="contact-card" href="mailto:info@applet.com">
+                        <div class="icon-block">
+                            <img src="img/smile2.svg" alt="Smiling face" class="contact-icon">
+                        </div>
+                        <h3>Email us</h3>
+                        <p>For inquiries, contact us.</p>
+                        <p class="contact-info">info@applet.com</p>
+                    </a>
+                    <a class="contact-card" href="mailto:support@applet.com">
+                        <div class="icon-block">
+                            <img src="img/message.svg" alt="Message icon" class="contact-icon">
+                        </div>
+                        <h3>Chat with us</h3>
+                        <p>Get quick replies.</p>
+                        <p class="contact-info">support@applet.com</p>
+                    </a>
+                    <a class="contact-card" href="https://maps.google.com/?q=123+Innovation+Street,+San+Francisco,+CA+94105" target="_blank" rel="noopener noreferrer">
+                        <div class="icon-block">
+                            <img src="img/location.svg" alt="Location pin" class="contact-icon">
+                        </div>
+                        <h3>Visit us</h3>
+                        <p>Visit our office HQ.</p>
+                        <p class="contact-info">123 Innovation Street, San Francisco, CA 94105</p>
+                    </a>
+                    <a class="contact-card" href="tel:+14151234567">
+                        <div class="icon-block">
+                            <img src="img/phone.svg" alt="Phone icon" class="contact-icon">
+                        </div>
+                        <h3>Call us</h3>
+                        <p>Mon—Fri, 9 AM — 6 PM.</p>
+                        <p class="contact-info">+1 (415) 123-4567</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>© 2025 Applet. All rights reserved.</p>
+            <div class="societies">
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/twitter.svg" alt="Twitter icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/linkedin.svg" alt="LinkedIn icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/facebook.svg" alt="Facebook icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/github.svg" alt="GitHub icon" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <img src="img/arrow-up.svg" alt="Scroll to top arrow">
+    </button>
+</body>
+</html>
