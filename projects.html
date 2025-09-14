@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Applet | Project</title>
+    <script>
+        (function() {
+            const theme = localStorage.getItem('theme');
+            if (theme === 'dark') {
+                document.documentElement.classList.add('dark');
+            }
+        })();
+    </script>
+</head>
+</head>
+
+
+<body>
+    <input type="checkbox" id="theme-toggle" hidden>
+    <header id="header">
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo-href">
+                    <img src="img/logo.svg" alt="Applet company logo" class="logo-img">
+                    <span class="logo-text">Applet</span>
+                </a>
+                <div class="nav-group">
+                    <div class="nav-links-wrapper">
+                        <ul class="nav-links">
+                            <li><a href="index.html#about">About</a></li>
+                            <li><a href="projects.html">Projects</a></li>
+                            <li><a href="index.html#faq">FAQ</a></li>
+                            <li><a href="index.html#contacts">Contacts</a></li>
+                        </ul>
+                        <label for="theme-toggle" class="theme-toggle-btn desktop-theme-toggle" aria-label="Switch theme">
+                            <img src="img/sun_icon.svg" alt="Light theme" class="icon-sun">
+                            <img src="img/moon_icon.svg" alt="Dark theme" class="icon-moon">
+                        </label>
+                        <div class="mobile-menu-footer">
+                            <div class="societies">
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/twitter.svg" alt="Twitter icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/linkedin.svg" alt="LinkedIn icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/facebook.svg" alt="Facebook icon" class="social-icon">
+                                </a>
+                                <a target="_blank" rel="noopener noreferrer" href="#">
+                                    <img src="img/github.svg" alt="GitHub icon" class="social-icon">
+                                </a>
+                            </div>
+                            <label for="theme-toggle" class="theme-toggle-btn" aria-label="Switch theme">
+                                <img src="img/sun_icon2.svg" alt="Light theme" class="icon-sun2">
+                                <img src="img/moon_icon2.svg" alt="Dark theme" class="icon-moon2">
+                            </label>
+                        </div>
+                    </div>
+                    <div class="burger-menu-toggle">
+                        <div class="burger-icon">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main class="projects-page">
+        <section class="projects">
+            <div class="container">
+                <header>
+                    <p class="tema">Latest projects</p>
+                    <h1>Innovations we’re proud of</h1>
+                    <p>Explore our portfolio of innovative, tailored solutions delivering exceptional results for our
+                        clients.</p>
+                </header>
+                <div class="projects-nav">
+                    <p class="active">View all</p>
+                    <p>Websites</p>
+                    <p>Applications</p>
+                </div>
+                <div class="news-list">
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Applet. All rights reserved.</p>
+            <div class="societies">
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/twitter.svg" alt="Twitter icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/linkedin.svg" alt="LinkedIn icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/facebook.svg" alt="Facebook icon" class="social-icon">
+                </a>
+                <a target="_blank" rel="noopener noreferrer" href="#">
+                    <img src="img/github.svg" alt="GitHub icon" class="social-icon">
+                </a>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <button class="scroll-to-top" aria-label="Scroll to top">
+        <img src="img/arrow-up.svg" alt="Scroll to top arrow">
+    </button>
+</body>
+</html>
